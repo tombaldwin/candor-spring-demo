@@ -1,0 +1,2 @@
+# the order domain is pure business logic — no I/O, even transitively (three calls deep counts)
+deny Net Db Fs com.shop.domain
